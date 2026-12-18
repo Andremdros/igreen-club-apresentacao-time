@@ -878,9 +878,9 @@ h2 .g{color:var(--greenD)}
 .wz li b{white-space:nowrap}
 
 .smtl{position:relative;z-index:2;margin-top:78px;height:4px;border-radius:4px;background:rgba(255,255,255,.12)}
-.smfill{position:absolute;left:0;top:0;bottom:0;width:calc(100% * 2.5 / 7);border-radius:4px;background:var(--green);box-shadow:0 0 14px rgba(24,255,0,.7)}
+.smfill{position:absolute;left:0;top:0;bottom:0;width:calc(100% * .5 / 7);border-radius:4px;background:var(--green);box-shadow:0 0 14px rgba(24,255,0,.7)}
 .slide.on .smfill{animation:dvgrow 1.6s cubic-bezier(.2,.8,.2,1) .4s both;transform-origin:left}
-.smnow{position:absolute;left:calc(100% * 2.5 / 7);top:-34px;transform:translateX(-50%);font:700 13px/1 'Montserrat';letter-spacing:.08em;text-transform:uppercase;color:#0A0F0A;background:var(--green);padding:7px 10px;border-radius:8px;white-space:nowrap}
+.smnow{position:absolute;left:calc(100% * .5 / 7);top:-34px;transform:translateX(-50%);font:700 13px/1 'Montserrat';letter-spacing:.08em;text-transform:uppercase;color:#0A0F0A;background:var(--green);padding:7px 10px;border-radius:8px;white-space:nowrap}
 .smnow::after{content:"";position:absolute;left:50%;bottom:-24px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(24,255,0,.25)}
 .smacts{position:relative;z-index:2;margin-top:26px;display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
 .sma{position:relative;display:flex;flex-direction:column;gap:8px;padding:20px 18px;border-radius:18px;background:rgba(10,15,10,.75);border:1px solid rgba(255,255,255,.13);min-height:300px;padding:24px 20px}
@@ -906,6 +906,8 @@ h2 .g{color:var(--greenD)}
 .smreg ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
 .smreg li{position:relative;padding-left:22px;font:500 16px/1.35 'Montserrat';color:#fff}
 .smreg li::before{content:"";position:absolute;left:0;top:2px;width:14px;height:14px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6.2l2 2 4-4.4' fill='none' stroke='%230A0F0A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
+
+.sma.now{border-color:rgba(24,255,0,.6)}
 
 /* animações de entrada */
 .slide{transform:translateX(80px) scale(.985)}
@@ -1103,8 +1105,8 @@ h2 .g{color:var(--greenD)}
   </div>
   <div class="smtl"><i class="smfill"></i><span class="smnow">Hoje · 18/12</span></div>
   <div class="smacts">
-    <div class="sma ok"><b>Ato 1 · 16/12</b><h4>Teaser · envelope</h4><p>"Algo grande está chegando..." disparado no CRM.</p><span class="smc">Post 01 · feito</span></div>
-    <div class="sma ok"><b>Ato 2 · 16 e 17/12</b><h4>Teaser · contagem</h4><p>"Você está preparado?" e a data 20.12 no Instagram.</p><span class="smc">Posts 02 a 04 · feito</span></div>
+    <div class="sma now"><b>Ato 1 · hoje, 18/12</b><h4>Teaser · envelope</h4><p>"Algo grande está chegando..." disparado no CRM.</p><span class="smc">Post 01 · CRM</span></div>
+    <div class="sma"><b>Ato 2 · 20/12</b><h4>Teaser · contagem</h4><p>"Você está preparado?" e a data 20.12 no Instagram.</p><span class="smc">Posts 02 a 04</span></div>
     <div class="sma hi"><b>Ato 3 · 20/12</b><h4>Lançamento com a Sol</h4><p>A Sol apresenta o Club no palco do iGreen Celebration 5 anos.</p><span class="smc">Vídeo 01 + stories</span></div>
     <div class="sma"><b>Ato 4</b><h4>Quem somos e como funciona</h4><p>A história da iGreen e o clube na tela, do cadastro ao uso.</p><span class="smc">Vídeos 02 e 03</span></div>
     <div class="sma"><b>Ato 5</b><h4>Revelação da embaixadora</h4><p>Suspense com silhueta; depois ela divide o perfil com a Sol.</p><span class="smc">Vídeos 04 e 05</span></div>
