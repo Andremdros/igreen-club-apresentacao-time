@@ -16,9 +16,6 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%;background:#000;overflow:hidden}
 body{position:fixed;inset:0;width:100%;overscroll-behavior:none;touch-action:manipulation}
-.rot{display:none}
-@media (orientation:portrait) and (max-width:900px){.rot{display:flex;position:fixed;left:50%;top:calc(50% + 28.125vw + 28px);transform:translateX(-50%);align-items:center;gap:10px;padding:10px 16px;border-radius:30px;border:1px solid rgba(24,255,0,.5);background:rgba(10,15,10,.8);color:#fff;font:600 13px/1.2 Montserrat,Arial,sans-serif;white-space:nowrap;z-index:60}.rot svg{width:20px;height:20px;stroke:#18FF00;fill:none;stroke-width:2;flex:none;animation:rotHint 2.4s ease-in-out infinite}}
-@keyframes rotHint{0%,30%{transform:rotate(0)}55%,80%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
 body{font-family:'Montserrat',Arial,sans-serif;color:var(--navy);-webkit-font-smoothing:antialiased}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
 .slide{position:absolute;inset:0;padding:150px 120px 90px;display:flex;flex-direction:column;overflow:hidden;opacity:0;visibility:hidden;transform:scale(1.02);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s .6s}
@@ -530,7 +527,6 @@ h2 .g{color:var(--greenD)}
 </style>
 </head>
 <body>
-<div class="rot" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Gire o celular para ver em tela cheia</div>
 <div id="stage">
 
 <!-- 1 · capa -->
