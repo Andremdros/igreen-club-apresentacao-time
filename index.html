@@ -877,6 +877,36 @@ h2 .g{color:var(--greenD)}
 
 .wz li b{white-space:nowrap}
 
+.smtl{position:relative;z-index:2;margin-top:78px;height:4px;border-radius:4px;background:rgba(255,255,255,.12)}
+.smfill{position:absolute;left:0;top:0;bottom:0;width:calc(100% * 2.5 / 7);border-radius:4px;background:var(--green);box-shadow:0 0 14px rgba(24,255,0,.7)}
+.slide.on .smfill{animation:dvgrow 1.6s cubic-bezier(.2,.8,.2,1) .4s both;transform-origin:left}
+.smnow{position:absolute;left:calc(100% * 2.5 / 7);top:-34px;transform:translateX(-50%);font:700 13px/1 'Montserrat';letter-spacing:.08em;text-transform:uppercase;color:#0A0F0A;background:var(--green);padding:7px 10px;border-radius:8px;white-space:nowrap}
+.smnow::after{content:"";position:absolute;left:50%;bottom:-24px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(24,255,0,.25)}
+.smacts{position:relative;z-index:2;margin-top:26px;display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.sma{position:relative;display:flex;flex-direction:column;gap:8px;padding:20px 18px;border-radius:18px;background:rgba(10,15,10,.75);border:1px solid rgba(255,255,255,.13);min-height:300px;padding:24px 20px}
+.sma b{font:700 12px/1 'Montserrat';letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+.sma h4{font:800 22px/1.15 'Montserrat';color:#fff}
+.sma p{font:500 16px/1.4 'Montserrat';color:var(--sky)}
+.smc{margin-top:auto;align-self:flex-start;font:700 12.5px/1.2 'Montserrat';color:#fff;padding:7px 10px;border-radius:8px;background:rgba(24,255,0,.12);border:1px solid rgba(24,255,0,.35)}
+.sma.ok{opacity:.62}
+.sma.ok .smc{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:var(--sky)}
+.sma.hi{border-color:var(--green);box-shadow:0 0 34px -10px rgba(24,255,0,.7)}
+.sma.dest{background:linear-gradient(160deg,#18FF00,#0E7A00);border-color:transparent}
+.sma.dest b,.sma.dest h4,.sma.dest p{color:#0A0F0A}
+.sma.dest .smc{background:rgba(10,15,10,.85);border-color:transparent;color:#fff}
+.smacts .sma:not(:last-child)::after{content:"›";position:absolute;right:-12px;top:50%;transform:translateY(-50%);font:800 18px/1 'Montserrat';color:var(--green);z-index:3}
+.smbot{position:relative;z-index:2;margin-top:34px;display:grid;grid-template-columns:auto 1fr 1.25fr;gap:20px;align-items:stretch}
+.smnum{display:flex;gap:30px;align-items:center;padding:20px 30px;border-radius:18px;background:rgba(10,15,10,.75);border:1px solid rgba(255,255,255,.13)}
+.smnum div{display:flex;flex-direction:column;gap:4px}
+.smnum b{font:800 64px/.9 'Montserrat';color:var(--green)}
+.smnum span{font:600 14px/1.2 'Montserrat';color:#fff}
+.smlin,.smreg{display:flex;flex-direction:column;gap:12px;padding:20px 24px;border-radius:18px;background:rgba(10,15,10,.75);border:1px solid rgba(255,255,255,.13)}
+.smch{display:flex;flex-wrap:wrap;gap:8px}
+.smch span{font:600 15px/1 'Montserrat';color:#fff;padding:9px 12px;border-radius:30px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.smreg ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.smreg li{position:relative;padding-left:22px;font:500 16px/1.35 'Montserrat';color:#fff}
+.smreg li::before{content:"";position:absolute;left:0;top:2px;width:14px;height:14px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6.2l2 2 4-4.4' fill='none' stroke='%230A0F0A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
+
 /* animações de entrada */
 .slide{transform:translateX(80px) scale(.985)}
 .slide.past{transform:translateX(-80px) scale(.985)}
@@ -1060,6 +1090,33 @@ h2 .g{color:var(--greenD)}
     <div class="co c3"><span>Tríade fixada</span></div>
   </div>
   <div class="foot">@igreenclub é um exemplo: o perfil oficial ainda não foi confirmado.</div>
+</section>
+
+<!-- 3b · social mídia: roadmap -->
+<section class="slide tp2 smr">
+  <div class="s2glow g1"></div><div class="s2glow g2"></div>
+  <div class="meta"><span>iGreen Club</span><span>Social mídia</span><span>Para a diretoria</span></div>
+  <div class="s2top">
+    <div><div class="eyebrow">Social mídia · roadmap v2.1</div>
+    <h2>Conteúdo que transforma <span class="g">seguidores em comunidade</span></h2></div>
+    <p class="s2lead">Comunicação institucional, sem tom de venda: a Sol apresenta o clube e mostra o site e o app em uso.</p>
+  </div>
+  <div class="smtl"><i class="smfill"></i><span class="smnow">Hoje · 18/12</span></div>
+  <div class="smacts">
+    <div class="sma ok"><b>Ato 1 · 16/12</b><h4>Teaser · envelope</h4><p>"Algo grande está chegando..." disparado no CRM.</p><span class="smc">Post 01 · feito</span></div>
+    <div class="sma ok"><b>Ato 2 · 16 e 17/12</b><h4>Teaser · contagem</h4><p>"Você está preparado?" e a data 20.12 no Instagram.</p><span class="smc">Posts 02 a 04 · feito</span></div>
+    <div class="sma hi"><b>Ato 3 · 20/12</b><h4>Lançamento com a Sol</h4><p>A Sol apresenta o Club no palco do iGreen Celebration 5 anos.</p><span class="smc">Vídeo 01 + stories</span></div>
+    <div class="sma"><b>Ato 4</b><h4>Quem somos e como funciona</h4><p>A história da iGreen e o clube na tela, do cadastro ao uso.</p><span class="smc">Vídeos 02 e 03</span></div>
+    <div class="sma"><b>Ato 5</b><h4>Revelação da embaixadora</h4><p>Suspense com silhueta; depois ela divide o perfil com a Sol.</p><span class="smc">Vídeos 04 e 05</span></div>
+    <div class="sma"><b>Ato 6 · contínuo</b><h4>Explicar e interagir</h4><p>Um benefício por conteúdo, com enquetes, quizzes e perguntas.</p><span class="smc">Vídeos 06 a 12</span></div>
+    <div class="sma dest"><b>Destino</b><h4>Relação com o público</h4><p>Quem entende o clube e conversa com a marca se sente parte.</p><span class="smc">Comentários, directs e stories</span></div>
+  </div>
+  <div class="smbot">
+    <div class="smnum"><div><b>6</b><span>atos</span></div><div><b>12</b><span>roteiros de vídeo</span></div><div><b>5</b><span>linhas editoriais</span></div></div>
+    <div class="smlin"><div class="rk">Linhas editoriais</div><div class="smch"><span>Campanha</span><span>Quem somos e benefícios</span><span>Interação</span><span>Sorteios</span><span>Datas do calendário</span></div></div>
+    <div class="smreg"><div class="rk">Regras de todo conteúdo</div><ul><li>Sem preço e sem promessa de ganho</li><li>Um benefício por conteúdo</li><li>A Sol como rosto fixo</li><li>Termina com pergunta ou enquete</li><li>Nunca para menores de 18 anos</li><li>Passa por Compliance e Jurídico</li></ul></div>
+  </div>
+  <div class="foot">Fonte: Roadmap de social mídia do iGreen Club, versão 2.1, de 18/12.</div>
 </section>
 
 <!-- 4 · criativos tráfego -->
